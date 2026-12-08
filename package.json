@@ -1,0 +1,46 @@
+{
+  "name": "agent-continue",
+  "version": "1.0.0",
+  "description": "Cross-agent /continue skill, <=300-char handoff memory protocol, Obsidian vault sync, and anti-forget Stop guard hooks for Antigravity, Claude Code, Codex, and more.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/waitaoxiao985/agent-continue.git"
+  },
+  "homepage": "https://github.com/waitaoxiao985/agent-continue#readme",
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "agent-skills",
+    "handoff",
+    "obsidian",
+    "continue",
+    "workflow"
+  ],
+  "bin": {
+    "agent-continue": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "hooks/",
+    "skills/",
+    "templates/",
+    "install.ps1",
+    "install.sh",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "install:global": "node bin/cli.mjs install --with-hooks",
+    "uninstall:global": "node bin/cli.mjs uninstall",
+    "doctor": "node bin/cli.mjs doctor"
+  }
+}
