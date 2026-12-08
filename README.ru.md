@@ -35,6 +35,18 @@
 
 ---
 
+## Видеодемо (45 секунд)
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="Превью 45-секундного видео: ноль квоты, эстафета /continue, Obsidian и хук-сторож" width="760" />
+</a>
+
+**[Смотреть / Скачать 1080p60 (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[Китайская версия 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## До и после
 
 <div align="center">

@@ -35,6 +35,18 @@ Untuk ke-50 kalinya. Jam 2 pagi. Saat ada 20 file belum di-commit di `git status
 
 ---
 
+## Demo Video 45 Detik
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="Pratinjau 45 detik: kuota 0%, estafet /continue, sinkronisasi Obsidian, dan hook penjaga" width="760" />
+</a>
+
+**[Tonton / Unduh Video 1080p60 Lengkap (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[Versi Mandarin 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## Sebelum vs. Sesudah
 
 <div align="center">

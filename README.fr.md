@@ -35,6 +35,18 @@ Pour la 50e fois. À 2 heures du matin. Avec 20 fichiers non commités dans `git
 
 ---
 
+## Démo vidéo (45 secondes)
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="Aperçu vidéo de 45s : quota à 0%, passation /continue, synchro Obsidian et hook garde-fou" width="760" />
+</a>
+
+**[Voir / Télécharger la vidéo 1080p60 (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[Version chinoise 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## Avant vs. Après
 
 <div align="center">

@@ -35,6 +35,18 @@
 
 ---
 
+## عرض فيديو سريع (45 ثانية)
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="معاينة 45 ثانية: نفاد الرصيد، التبديل عبر /continue، مزامنة Obsidian وخطاف الحماية" width="760" />
+</a>
+
+**[مشاهدة / تحميل الفيديو الكامل 1080p60 (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[النسخة الصينية 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## قبل الاستخدام مقابل بعده
 
 <div align="center">

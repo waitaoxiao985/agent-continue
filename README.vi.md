@@ -35,6 +35,18 @@ Lần thứ 50. Lúc 2 giờ sáng. Với 20 file chưa commit nằm trong `git 
 
 ---
 
+## Video Demo 45 Giây
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="Xem trước 45 giây: hết quota, chuyển tiếp /continue, đồng bộ Obsidian và hook canh gác" width="760" />
+</a>
+
+**[Xem / Tải Video 1080p60 Đầy Đủ (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[Bản tiếng Trung 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## Trước và Sau khi dùng
 
 <div align="center">

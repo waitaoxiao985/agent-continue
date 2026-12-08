@@ -35,6 +35,18 @@ Pela quinquagésima vez. Às 2 da manhã. Com 20 arquivos pendentes no `git stat
 
 ---
 
+## Demo em Vídeo (45 segundos)
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="Prévia de 45s: cota zerada, /continue, sincronização Obsidian e hook guardião" width="760" />
+</a>
+
+**[Assistir / Baixar Vídeo 1080p60 (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[Versão em chinês 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## Antes vs. Depois
 
 <div align="center">

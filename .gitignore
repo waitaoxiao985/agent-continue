@@ -4,5 +4,8 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+*.mp4
 .env*
 coverage/
+promo/.venv/
+promo/_build/

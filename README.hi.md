@@ -35,6 +35,18 @@
 
 ---
 
+## 45-सेकंड वीडियो डेमो
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="45 सेकंड प्रीव्यू: कोटा 0%, /continue हैंडऑफ़, Obsidian सिंक और गार्ड हुक" width="760" />
+</a>
+
+**[पूरा 1080p60 वीडियो देखें / डाउनलोड करें (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[चीनी संस्करण 1080p60](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## पहले बनाम अब
 
 <div align="center">

@@ -35,6 +35,18 @@ For the 50th time. At 2 AM. While I had 20 uncommitted files sitting in `git sta
 
 ---
 
+## 45-Second Video Demo
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="45s promo preview showing quota 0%, /continue handoff, Obsidian sync, and Stop guard hook" width="760" />
+</a>
+
+**[Watch / Download Full 1080p60 Video (English + Voice-over)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[中文版 1080p60 原片 (中文配音)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## Before vs. After
 
 <div align="center">

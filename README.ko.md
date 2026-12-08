@@ -35,6 +35,18 @@
 
 ---
 
+## 45초 프로모션 영상 미리보기
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="45초 소개 영상 미리보기: 할당량 0%, /continue 인수인계, Obsidian 동기화, 가드 훅" width="760" />
+</a>
+
+**[1080p60 풀 영상 보기 / 다운로드 (English)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · **[중국어판 1080p60 (中文配音)](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## 사용 전 vs 사용 후
 
 <div align="center">

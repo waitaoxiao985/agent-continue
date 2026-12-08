@@ -29,6 +29,12 @@ const EXPECTED_ASSETS = [
   './assets/before-after.jpg',
   './assets/obsidian-vault.jpg',
   './assets/hook-guard.jpg',
+  './assets/promo-preview.gif',
+];
+
+const EXPECTED_VIDEO_LINKS = [
+  'https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4',
+  'https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4',
 ];
 
 test('all 14 language READMEs exist, cross-link cleanly, embed all 4 illustrations, and keep exact install URLs', () => {
@@ -47,6 +53,10 @@ test('all 14 language READMEs exist, cross-link cleanly, embed all 4 illustratio
 
     for (const imgRel of EXPECTED_ASSETS) {
       assert.ok(content.includes(imgRel), `${readme} missing illustration ${imgRel}`);
+    }
+
+    for (const vidUrl of EXPECTED_VIDEO_LINKS) {
+      assert.ok(content.includes(vidUrl), `${readme} missing video URL ${vidUrl}`);
     }
 
     assert.ok(

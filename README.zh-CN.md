@@ -35,6 +35,18 @@
 
 ---
 
+## 45 秒宣传片预览（含中英文配音原片）
+
+<div align="center">
+<a href="https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0">
+  <img src="./assets/promo-preview.gif" alt="45秒宣传片预览：额度归零痛点、/continue 接力、Obsidian 同步与守卫钩子" width="760" />
+</a>
+
+**[观看 / 下载 1080p60 中文原片（中文配音）](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo_zh.mp4)** · **[English 1080p60 原片（英文配音）](https://github.com/waitaoxiao985/agent-continue/releases/download/v1.0.0/promo.mp4)** · [Release `v1.0.0`](https://github.com/waitaoxiao985/agent-continue/releases/tag/v1.0.0)
+</div>
+
+---
+
 ## 用不用它，体感差多少？
 
 <div align="center">
