@@ -31,8 +31,7 @@
     "templates/",
     "install.ps1",
     "install.sh",
-    "README.md",
-    "README.zh-CN.md",
+    "README*.md",
     "LICENSE"
   ],
   "engines": {
