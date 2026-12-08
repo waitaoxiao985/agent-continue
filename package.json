@@ -24,6 +24,7 @@
     "agent-continue": "./bin/cli.mjs"
   },
   "files": [
+    "assets/",
     "bin/",
     "hooks/",
     "skills/",
